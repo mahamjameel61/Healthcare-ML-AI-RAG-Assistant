@@ -1,0 +1,67 @@
+# ==============================
+# LangChain Core
+# ==============================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# ==============================
+# LLM Providers
+# ==============================
+langchain-mistralai
+langchain-groq
+langchain-google-genai
+langchain-xai
+langchain_huggingface
+
+# ==============================
+# Vector Database
+# ==============================
+chromadb
+langchain-chroma
+
+# ==============================
+# Embeddings
+# ==============================
+sentence-transformers
+
+# ==============================
+# Document Loaders / File Handling
+# ==============================
+pypdf
+python-docx
+unstructured
+beautifulsoup4
+
+# ==============================
+# Environment Variables
+# ==============================
+python-dotenv
+
+# ==============================
+# Web / API
+# ==============================
+tqdm
+requests
+httpx
+fastapi
+uvicorn
+
+# ==============================
+# Application UI
+# ==============================
+streamlit
+gradio
+
+
+# ==============================
+# Data Processing
+# ==============================
+numpy
+pandas
+
+# ==============================
+# Optional: Tokenization
+# ==============================
+tiktoken
