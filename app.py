@@ -234,4 +234,4 @@ with gr.Blocks(title="Healthcare ML & AI RAG Assistant") as demo:
 
 
 if __name__ == "__main__":
-    demo.launch(share=True)
+    demo.launch()
