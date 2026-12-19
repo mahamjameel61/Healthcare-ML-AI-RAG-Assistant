@@ -16,7 +16,18 @@ The book takes a practical, hands-on approach to big data, AI, and machine learn
 - **Fast inference** through Groq
 
 ---
+### 📸 Screenshots
 
+#### Home screen
+<img width="600" height="350" alt="Screenshot 2026-12-19 170951" src="https://github.com/user-attachments/assets/d1137689-92f3-4335-9bf0-656a04825023" />
+
+#### Question and grounded answer
+<img width="600" height="350" alt="Screenshot 2026-12-19 163728" src="https://github.com/user-attachments/assets/1ce1522c-e3fc-45bc-889a-bb24d0929b27" />
+
+#### Retrieved source previews
+<img width="600" height="350" alt="Screenshot 2026-12-19 163750" src="https://github.com/user-attachments/assets/6e95df7b-5e79-4d85-b383-7b9272dcb3d5" />
+
+----
 ### 🧠 RAG Pipeline
 
 ```mermaid
@@ -62,7 +73,22 @@ The system prompt tells the model to base its answers primarily on the supplied 
 > *"I could not find the answer in the available knowledge base."*
 
 ---
+### 💻 Usage
 
+#### Gradio Web app 
+#### Quick demo: https://344cb2a2c81b8454f7.gradio.live
+1. Upload one or more PDFs and click **Process & Index PDFs**. If `chroma_db/` already exists, it is loaded automatically.
+2. Ask a question in the chat.
+3. Toggle **Show retrieved chunk previews** to see exactly which passages (with source and page number) the answer was based on.
+   
+#### Example questions
+- *How is machine learning applied in clinical diagnosis?*
+- *What challenges exist with healthcare datasets?*
+- *How should the performance of a healthcare ML model be evaluated?*
+- *What are the ethical implications of using AI in healthcare?*
+- *What can we learn from the case studies in the book?*
+
+---
 ### 🛠️ Tech Stack
 
 | Layer | Technology |
@@ -77,7 +103,6 @@ The system prompt tells the model to base its answers primarily on the supplied 
 | Config | `python-dotenv` |
 
 ---
-
 ### 📁 Project Structure
 
 ```text
@@ -101,38 +126,16 @@ Healthcare AI RAG Assistant/
 
 ---
 
-### 💻 Usage
-
-#### Web app (Gradio)
-#### Quick demo: 
-1. Upload one or more PDFs and click **Process & Index PDFs**. If `chroma_db/` already exists, it is loaded automatically.
-2. Ask a question in the chat.
-3. Toggle **Show retrieved chunk previews** to see exactly which passages (with source and page number) the answer was based on.
-   
-#### Example questions
-
-- *How is machine learning applied in clinical diagnosis?*
-- *What challenges exist with healthcare datasets?*
-- *How should the performance of a healthcare ML model be evaluated?*
-- *What are the ethical implications of using AI in healthcare?*
-- *What can we learn from the case studies in the book?*
-
----
-
 ### 📝 Notes
-
 - **Re-indexing:** if you change the embedding model or chunking settings, delete `chroma_db/` and rebuild it. Mixing embeddings from different models gives poor retrieval.
 - **Duplicate indexing:** uploading the same PDF twice in the web app adds its chunks again. Delete `chroma_db/` to start fresh.
 - **Windows paths:** use forward slashes (`Document_loader/...pdf`) or a raw string in `createdb.py` to avoid escape-character issues.
 
 ---
-
 ### ⚠️ Disclaimer
 This project is for **educational purposes only**. It is not a medical device and must not be used for clinical decision-making or as a substitute for professional medical advice.
 
 ---
-
 ### 🙏 Acknowledgements
-
 - *Machine Learning and AI for Healthcare*, the knowledge source for this project
 - [LangChain](https://www.langchain.com/), [ChromaDB](https://www.trychroma.com/), [Hugging Face](https://huggingface.co/), [Groq](https://groq.com/), and [Gradio](https://www.gradio.app/)
